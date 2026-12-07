@@ -1,0 +1,13 @@
+# anotações, instruções e design
+docs/
+
+# dependências e arquivos gerados
+node_modules/
+dist/
+
+# segredos e configurações locais
+.env
+.env.*
+!.env.example
+.claude/
+*.log
