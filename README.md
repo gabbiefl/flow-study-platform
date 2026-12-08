@@ -9,9 +9,9 @@
 ![React](https://img.shields.io/badge/React-6A55A3?style=for-the-badge&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6A55A3?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6A55A3?style=for-the-badge&logo=vite&logoColor=white)
+![Node](https://img.shields.io/badge/NodeJS-6A55A3?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-6A55A3?style=for-the-badge&logo=express&logoColor=white)
 
-![Node](https://img.shields.io/badge/NodeJS-planejado-93D1B5?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-planejado-93D1B5?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-planejado-93D1B5?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-planejado-93D1B5?style=flat-square&logo=prisma&logoColor=white)
 
@@ -36,9 +36,22 @@ Quem estuda costuma dividir a rotina entre vários aplicativos: um para anotaç�
 ## Tecnologias
 
 - **Frontend:** React, TypeScript e Vite
-- **Backend (planejado):** Node.js, Express, PostgreSQL e Prisma
+- **Backend:** Node.js, Express e TypeScript
+- **Banco de dados (planejado):** PostgreSQL e Prisma
 
 ## Como rodar
+
+Requer Node.js 22.12 ou superior. Use um terminal para cada parte.
+
+**Backend** (http://localhost:3333)
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+**Frontend** (http://localhost:5173)
 
 ```bash
 cd frontend

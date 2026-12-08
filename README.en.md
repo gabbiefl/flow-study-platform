@@ -9,9 +9,9 @@
 ![React](https://img.shields.io/badge/React-6A55A3?style=for-the-badge&logo=react&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-6A55A3?style=for-the-badge&logo=typescript&logoColor=white)
 ![Vite](https://img.shields.io/badge/Vite-6A55A3?style=for-the-badge&logo=vite&logoColor=white)
+![Node](https://img.shields.io/badge/NodeJS-6A55A3?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-6A55A3?style=for-the-badge&logo=express&logoColor=white)
 
-![Node](https://img.shields.io/badge/NodeJS-planned-93D1B5?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-planned-93D1B5?style=flat-square&logo=express&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-planned-93D1B5?style=flat-square&logo=postgresql&logoColor=white)
 ![Prisma](https://img.shields.io/badge/Prisma-planned-93D1B5?style=flat-square&logo=prisma&logoColor=white)
 
@@ -36,9 +36,22 @@ Students often split their routine across several apps: one for notes, another f
 ## Tech stack
 
 - **Frontend:** React, TypeScript and Vite
-- **Backend (planned):** Node.js, Express, PostgreSQL and Prisma
+- **Backend:** Node.js, Express and TypeScript
+- **Database (planned):** PostgreSQL and Prisma
 
 ## Getting started
+
+Requires Node.js 22.12 or later. Use one terminal for each part.
+
+**Backend** (http://localhost:3333)
+
+```bash
+cd backend
+npm install
+npm run dev
+```
+
+**Frontend** (http://localhost:5173)
 
 ```bash
 cd frontend
