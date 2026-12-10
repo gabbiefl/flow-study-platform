@@ -1,12 +1,12 @@
-import Saudacao from "./components/Saudacao";
-import StatusServidor from "./components/StatusServidor";
+import Greeting from "./components/Greeting";
+import ServerStatus from "./components/ServerStatus";
 
 const App = () => {
   return (
     <>
-      <h1>Flow</h1>
-      <Saudacao nome="Gabriela" periodo="Bom dia" />
-      <StatusServidor/>
+      <h1 className="font-heading text-accent">flow</h1>
+      <Greeting name="Gabriela" greeting="Bom dia" />
+      <ServerStatus />
     </>
   );
 };

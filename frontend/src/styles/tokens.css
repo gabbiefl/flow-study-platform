@@ -1,0 +1,102 @@
+/*
+  flow — tokens de design
+  fonte: protótipo em docs/design/prototipo/
+
+  como ler:
+  - tokens primitivos: valores crus (não use direto nos componentes)
+  - tokens semânticos: o papel de cada cor; é o que os componentes usam
+  - temas: cada preset troca só os tokens de destaque e de banner
+*/
+
+:root {
+  /* ---------- tipografia ---------- */
+  --typeface-heading: 'Faculty Glyphic', Georgia, serif; /* títulos, números, nomes de itens */
+  --typeface-body: 'Newsreader', Georgia, serif;       /* todo o resto */
+  --typeface-code: 'JetBrains Mono', monospace;       /* blocos de código nas anotações */
+
+  --font-size-display: 88px;   /* timer de foco */
+  --font-size-highlight: 44px;  /* percentuais e totais em destaque */
+  --font-size-page: 34px;    /* nome na tela inicial */
+  --font-size-title: 32px;    /* título de página de módulo */
+  --font-size-stat: 26px;    /* números de resumo (12 dias, 84%) */
+  --font-size-section: 18px;     /* título de seção */
+  --font-size-item: 16px;      /* nome de item em lista, corpo */
+  --font-size-supporting: 14px;     /* texto secundário */
+  --font-size-caption: 13px;   /* legendas, metadados */
+  --font-size-min: 12px;    /* rótulos de eixo, datas pequenas */
+
+  /* ---------- espaçamento ---------- */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 28px;
+  --space-7: 36px;   /* entre seções */
+  --space-8: 40px;   /* margem lateral da página */
+
+  /* ---------- raios ---------- */
+  --corner-sm: 6px;      /* faixa de título, tags */
+  --corner-md: 10px;     /* campos, linhas */
+  --corner-lg: 12px;     /* cards */
+  --corner-xl: 16px;    /* bloco principal (foco, resumo) */
+  --corner-icon: 18px; /* ícone quadrado de página */
+  --corner-pill: 999px;
+
+  /* ---------- largura ---------- */
+  --content-width: 1040px;
+  --touch-height: 44px;
+
+  /* ---------- neutros (fixos em todos os temas) ---------- */
+  --foreground: #2E2939;
+  --foreground-muted: #6B6578;
+  --foreground-subtle: #9A94A6;
+  --stroke: #ECE7F3;
+  --stroke-subtle: #F3F0F7;
+  --background: #FCFBFE;
+  --surface: #FFFFFF;
+  --empty: #F1EEF5;       /* célula vazia, trilho de barra */
+  --column: #F7F5FA;      /* fundo de colunas (semana, rotina) */
+  --danger: #A8324A;
+
+  /* ---------- áreas (fixas em todos os temas) ---------- */
+  --area-study: #B9A3E3;
+  --area-exercise: #93D1B5;
+  --area-habits: #F0AFC5;
+  --area-planning: #F4C29C;
+  --area-work: #E6E2EC;
+
+  /* ---------- tema padrão: lilás ---------- */
+  --accent: #6A55A3;                      /* botões, data de hoje, timer, links */
+  --accent-soft: #F1EBFA;                /* fundo do bloco de foco, linha selecionada */
+  --accent-band: rgba(205,186,240,0.4);  /* faixa translúcida atrás de títulos */
+  --banner-start: #E7DCF6;
+  --banner-end: #F6E2EC;
+  --banner: linear-gradient(100deg, var(--banner-start), var(--banner-end));
+}
+
+[data-theme="peach"] {
+  --accent: #9A5A3C;
+  --accent-soft: #FBEDE2;
+  --accent-band: rgba(246,196,160,0.4);
+  --banner-start: #F9DFCC;
+  --banner-end: #F7E6EE;
+}
+
+[data-theme="mint"] {
+  --accent: #3E7A62;
+  --accent-soft: #E5F3EC;
+  --accent-band: rgba(160,215,188,0.4);
+  --banner-start: #D3EDE1;
+  --banner-end: #E6EEF8;
+}
+
+[data-theme="sky"] {
+  --accent: #3F6597;
+  --accent-soft: #E8F0FA;
+  --accent-band: rgba(170,200,238,0.4);
+  --banner-start: #D6E5F6;
+  --banner-end: #ECE5F7;
+}
+
+/* algodão doce: a definir. ao criar, confira o contraste de --accent com o branco (mínimo 4,5:1). */
