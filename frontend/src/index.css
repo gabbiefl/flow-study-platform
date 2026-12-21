@@ -25,6 +25,7 @@
 
   /* destaque: muda conforme o tema */
   --color-accent: var(--accent); /* botões, links, o que é interativo */
+  --color-accent-band: var(--accent-band); /* fundo de botões, links, o que é interativo */
 
   /* texto (foreground = o que fica na frente) */
   --color-foreground: var(--foreground);             /* texto principal */
@@ -34,6 +35,6 @@
   --color-stroke: var(--stroke);               /* divisórias */
   --color-stroke-subtle: var(--stroke-subtle); /* divisórias mais claras */
 
-  /* fundo da página (background = o que fica atrás) */
+  /* fundo da página  */
   --color-background: var(--background);
 }

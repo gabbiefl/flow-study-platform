@@ -1,3 +1,4 @@
+import Button from "./components/Button";
 import Greeting from "./components/Greeting";
 import ServerStatus from "./components/ServerStatus";
 
@@ -7,6 +8,8 @@ const App = () => {
       <h1 className="font-heading text-accent">flow</h1>
       <Greeting name="Gabriela" greeting="Bom dia" />
       <ServerStatus />
+      <Button variant="primary">começar</Button>
+      <Button variant="soft">pular pausa</Button>
     </>
   );
 };
