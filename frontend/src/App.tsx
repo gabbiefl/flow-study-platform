@@ -1,8 +1,11 @@
 import Button from "./components/Button";
 import Greeting from "./components/Greeting";
 import ServerStatus from "./components/ServerStatus";
+import TextField from "./components/TextField";
+import { useState } from "react";
 
 const App = () => {
+  const [email, setEmail] = useState("");
   return (
     <>
       <h1 className="font-heading text-accent">flow</h1>
@@ -10,6 +13,12 @@ const App = () => {
       <ServerStatus />
       <Button variant="primary">começar</Button>
       <Button variant="soft">pular pausa</Button>
+      <TextField
+        label="e-mail"
+        placeholder="você@email.com"
+        value={email}
+        onChange={setEmail}
+      />
     </>
   );
 };
